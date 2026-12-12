@@ -2,16 +2,16 @@
 
 <h1 align="center">DSH Extensions</h1>
 
-> **[DSH 0.3.0 RC1 · 0.1.11](https://github.com/gulagala001/dsh-extensions/releases/latest)** · Use the RC1 .tgz asset. The installation links below are for DSH 0.2.2.
+> **[DSH 0.3.0 RC1 · 0.1.11](https://github.com/gulagala001/dsh-extensions/releases/latest)** · For earlier DSH versions, use a [matching release](https://github.com/gulagala001/dsh-extensions/releases).
 
 <p align="center"><strong>Manage skills, MCP servers, instruction files, custom commands and hooks from the DSH Plugins page.</strong><br>DeepSeek Harness plugin</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 <p align="center">
-  <a href="https://github.com/gulagala001/dsh-extensions/releases/tag/v0.1.10-dsh.0.2.2-rc.3"><img alt="DSH Extensions 0.1.10" src="https://img.shields.io/badge/release-0.1.10-0969da?style=flat-square"></a>
+  <a href="https://github.com/gulagala001/dsh-extensions/releases/tag/v0.1.11-dsh.0.3.0-rc.1"><img alt="DSH Extensions 0.1.11" src="https://img.shields.io/badge/release-0.1.11-0969da?style=flat-square"></a>
   <a href="https://github.com/gulagala001/dsh-extensions/releases"><img alt="GitHub release downloads" src="https://img.shields.io/github/downloads/gulagala001/dsh-extensions/total?style=flat-square&amp;label=GitHub%20release%20downloads"></a>
-  <a href="#readme-install"><img alt="DSH 0.2.2-rc.3" src="https://img.shields.io/badge/DSH-0.2.2--rc.3-0969da?style=flat-square"></a>
+  <a href="#readme-install"><img alt="DSH 0.3.0-rc.1" src="https://img.shields.io/badge/DSH-0.3.0--rc.1-0969da?style=flat-square"></a>
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-0969da?style=flat-square"></a>
 </p>
 
@@ -23,17 +23,17 @@ DSH already reads skills, MCP servers, AGENTS.md and similar extensions, but mos
 
 ## Quick start
 
-**Requires:** DSH **0.2.2-rc.3** and Node.js **24.9.0+**.
+**Requires:** DSH **0.3.0-rc.1** and Node.js **24.22.3 (24.x) / ≥26.13.1**.
 
 ### 1. Install
 
 In DSH, open **Plugins → Add plugin** and paste:
 
 ```text
-https://github.com/gulagala001/dsh-extensions/releases/download/v0.1.10-dsh.0.2.2-rc.3/dsh-extensions-0.1.10-dsh.0.2.2-rc.3.tgz
+https://github.com/gulagala001/dsh-extensions/releases/download/v0.1.11-dsh.0.3.0-rc.1/dsh-extensions-0.1.11-dsh.0.3.0-rc.1.tgz
 ```
 
-When your current task finishes, enable the plugin or restart DSH when prompted. For command-line installs, upgrades and removal, see the [installation guide](docs/install_EN.md). Checksums: [SHA256SUMS](https://github.com/gulagala001/dsh-extensions/releases/download/v0.1.10-dsh.0.2.2-rc.3/SHA256SUMS).
+When your current task finishes, enable the plugin or restart DSH when prompted. For command-line installs, upgrades and removal, see the [installation guide](docs/install_EN.md). Checksums: [SHA256SUMS](https://github.com/gulagala001/dsh-extensions/releases/download/v0.1.11-dsh.0.3.0-rc.1/SHA256SUMS).
 
 ### 2. Try it
 
@@ -85,7 +85,7 @@ Skills bundled with DSH or provided by other plugins are read-only. Copy them to
 
 ## Development and license
 
-The package name is `dsh-extensions`. Download it only from this repository's releases. You need Node.js 24.9.0+ and pnpm 11.28.5:
+The package name is `dsh-extensions`. Download it only from this repository's releases. You need Node.js 24.22.3 (24.x) / ≥26.13.1 and pnpm 11.28.5:
 
 ```sh
 node scripts/prepare-host-sdk.mjs
