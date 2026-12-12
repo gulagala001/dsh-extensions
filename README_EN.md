@@ -2,6 +2,8 @@
 
 <h1 align="center">DSH Extensions</h1>
 
+> **The local development build targets DSH 0.3.0 Alpha 1.**  The release links and requirements below describe the previous public build.
+
 <p align="center"><strong>Manage skills, MCP servers, instruction files, custom commands and hooks from the DSH Plugins page.</strong><br>DeepSeek Harness plugin</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
